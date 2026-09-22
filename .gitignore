@@ -144,6 +144,12 @@ ENV/
 env.bak/
 venv.bak/
 
+# Local scratch/testing artifacts
+vt_auth_plan.json
+vt_smoke_plan.json
+*.csv
+vttest.py
+
 # Spyder project settings
 .spyderproject
 .spyproject
